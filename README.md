@@ -38,3 +38,4 @@ App runs on `http://localhost:3000`.
 ## API Endpoints
 - `POST /api/upload`: Upload CSV/Excel file.
 - `GET /api/status/:id`: Check job status.
+# Email-validator
